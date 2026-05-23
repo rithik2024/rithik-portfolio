@@ -1,0 +1,842 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Rithikkumar S — AI Engineer & Data Science Student specializing in Machine Learning, Python Development, and intelligent applications. Explore my projects, skills, and journey." />
+  <meta name="keywords" content="Rithikkumar, AI Engineer, Data Science, Machine Learning, Python Developer, Portfolio" />
+  <meta name="author" content="Rithikkumar S" />
+  <meta property="og:title" content="Rithikkumar S | AI Engineer & Data Scientist" />
+  <meta property="og:description" content="Building intelligent systems at the intersection of AI and creativity." />
+  <meta property="og:type" content="website" />
+  <title>Rithikkumar S | AI Engineer &amp; Data Scientist</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+
+  <!-- Lucide Icons CDN -->
+  <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Animated Cursor -->
+  <div id="cursor" class="cursor" aria-hidden="true"></div>
+  <div id="cursor-follower" class="cursor-follower" aria-hidden="true"></div>
+
+  <!-- Scroll Progress -->
+  <div id="scroll-progress" class="scroll-progress" aria-hidden="true"></div>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav id="navbar" class="navbar" role="navigation" aria-label="Main navigation">
+    <div class="nav-container">
+      <a href="#home" class="nav-logo" aria-label="Rithikkumar S - Home">
+        <span class="logo-text">RS</span>
+        <span class="logo-dot"></span>
+      </a>
+
+      <ul class="nav-links" role="list">
+        <li><a href="#home" class="nav-link active" data-section="home">Home</a></li>
+        <li><a href="#about" class="nav-link" data-section="about">About</a></li>
+        <li><a href="#skills" class="nav-link" data-section="skills">Skills</a></li>
+        <li><a href="#projects" class="nav-link" data-section="projects">Projects</a></li>
+        <li><a href="#education" class="nav-link" data-section="education">Education</a></li>
+        <li><a href="#certifications" class="nav-link" data-section="certifications">Certifications</a></li>
+        <li><a href="#contact" class="nav-link" data-section="contact">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button id="theme-toggle" class="theme-btn" aria-label="Toggle dark/light theme" title="Toggle theme">
+          <i data-lucide="sun" class="icon-sun"></i>
+          <i data-lucide="moon" class="icon-moon"></i>
+        </button>
+        <a href="#contact" class="nav-cta" aria-label="Hire Me">Hire Me</a>
+        <button id="menu-toggle" class="menu-btn" aria-label="Toggle mobile menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Menu -->
+    <div id="mobile-menu" class="mobile-menu" role="dialog" aria-label="Mobile navigation" aria-hidden="true">
+      <ul role="list">
+        <li><a href="#home" class="mobile-link">Home</a></li>
+        <li><a href="#about" class="mobile-link">About</a></li>
+        <li><a href="#skills" class="mobile-link">Skills</a></li>
+        <li><a href="#projects" class="mobile-link">Projects</a></li>
+        <li><a href="#education" class="mobile-link">Education</a></li>
+        <li><a href="#certifications" class="mobile-link">Certifications</a></li>
+        <li><a href="#contact" class="mobile-link">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ===== HERO SECTION ===== -->
+  <section id="home" class="hero" aria-label="Hero section">
+    <div class="hero-bg">
+      <canvas id="particles-canvas" aria-hidden="true"></canvas>
+      <div class="hero-gradient" aria-hidden="true"></div>
+      <div class="hero-grid" aria-hidden="true"></div>
+    </div>
+
+    <div class="hero-container">
+      <div class="hero-content">
+        <div class="hero-badge reveal-up">
+          <span class="badge-dot" aria-hidden="true"></span>
+          <span>Available for Opportunities</span>
+        </div>
+
+        <h1 class="hero-name reveal-up">
+          <span class="name-line">Rithikkumar</span>
+          <span class="name-line accent-gradient"> S</span>
+        </h1>
+
+        <div class="hero-roles reveal-up">
+          <span class="role-prefix">I'm a </span>
+          <span id="typed-role" class="typed-text" aria-live="polite"></span>
+          <span class="cursor-blink" aria-hidden="true">|</span>
+        </div>
+
+        <p class="hero-tagline reveal-up">
+          Building intelligent systems at the intersection of <strong>AI</strong>, <strong>Data Science</strong>, and <strong>creativity</strong> — turning complex data into meaningful human experiences.
+        </p>
+
+        <div class="hero-actions reveal-up">
+          <a href="#projects" class="btn btn-primary" id="view-work-btn">
+            <i data-lucide="code-2"></i>
+            View My Work
+          </a>
+          <a href="#contact" class="btn btn-secondary" id="contact-btn">
+            <i data-lucide="mail"></i>
+            Get In Touch
+          </a>
+          <a href="resume.pdf" class="btn btn-ghost" id="resume-btn" download aria-label="Download Resume">
+            <i data-lucide="download"></i>
+            Resume
+          </a>
+        </div>
+
+        <div class="hero-socials reveal-up">
+          <a href="mailto:rithick1509@gmail.com" class="social-link" aria-label="Email Rithikkumar" title="Email">
+            <i data-lucide="mail"></i>
+          </a>
+          <a href="tel:+916381587660" class="social-link" aria-label="Call Rithikkumar" title="Phone">
+            <i data-lucide="phone"></i>
+          </a>
+          <a href="https://github.com/" class="social-link" target="_blank" rel="noopener noreferrer" aria-label="GitHub Profile" title="GitHub">
+            <i data-lucide="github"></i>
+          </a>
+          <a href="https://linkedin.com/" class="social-link" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn Profile" title="LinkedIn">
+            <i data-lucide="linkedin"></i>
+          </a>
+        </div>
+      </div>
+
+      <div class="hero-visual reveal-right">
+        <div class="profile-frame">
+          <div class="profile-ring ring-1" aria-hidden="true"></div>
+          <div class="profile-ring ring-2" aria-hidden="true"></div>
+          <div class="profile-ring ring-3" aria-hidden="true"></div>
+          <div class="profile-img-wrap">
+            <img src="profile_avatar.png" alt="Rithikkumar S - AI Engineer" class="profile-img" loading="eager" />
+            <div class="profile-overlay" aria-hidden="true"></div>
+          </div>
+          <div class="floating-badge badge-ai" aria-hidden="true">
+            <i data-lucide="brain"></i>
+            <span>AI / ML</span>
+          </div>
+          <div class="floating-badge badge-py" aria-hidden="true">
+            <i data-lucide="code"></i>
+            <span>Python</span>
+          </div>
+          <div class="floating-badge badge-data" aria-hidden="true">
+            <i data-lucide="bar-chart-2"></i>
+            <span>Data Science</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-scroll" aria-label="Scroll down indicator">
+      <div class="scroll-line" aria-hidden="true"></div>
+      <span>Scroll</span>
+    </div>
+  </section>
+
+  <!-- ===== ABOUT SECTION ===== -->
+  <section id="about" class="section about-section" aria-label="About section">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <span class="section-tag">Who I Am</span>
+        <h2 class="section-title">About <span class="accent-gradient">Me</span></h2>
+        <p class="section-subtitle">Passionate AI engineer blending technical depth with creative vision</p>
+      </div>
+
+      <div class="about-grid">
+        <div class="about-text reveal-left">
+          <p class="about-lead">
+            I'm <strong>Rithikkumar S</strong>, a B.Tech student in <strong>Artificial Intelligence and Data Science</strong> at Dhanalakshmi Srinivasan Engineering College, with a deep passion for building intelligent, data-driven applications that solve real-world problems.
+          </p>
+          <p class="about-body">
+            My journey spans machine learning, Python development, and data analytics — with a unique creative edge in video editing using <strong>CapCut</strong> and <strong>DaVinci Resolve</strong>. I believe the most impactful technology tells a compelling story, and I bridge the gap between raw data and human experience.
+          </p>
+          <p class="about-body">
+            Whether it's predicting emotional trends with AI, crafting data visualizations in Excel and SQL, or producing polished video content — I bring analytical precision and creative flair to every project I undertake.
+          </p>
+
+          <div class="about-traits">
+            <div class="trait-chip"><i data-lucide="users"></i> Team Collaboration</div>
+            <div class="trait-chip"><i data-lucide="zap"></i> Quick Learner</div>
+            <div class="trait-chip"><i data-lucide="clock"></i> Time Management</div>
+            <div class="trait-chip"><i data-lucide="refresh-cw"></i> Adaptability</div>
+            <div class="trait-chip"><i data-lucide="video"></i> Video Editing</div>
+          </div>
+
+          <div class="about-langs">
+            <span class="lang-tag">🇬🇧 English</span>
+            <span class="lang-tag">🇮🇳 Tamil</span>
+          </div>
+        </div>
+
+        <div class="about-stats reveal-right">
+          <div class="stats-grid">
+            <div class="stat-card" id="stat-projects">
+              <div class="stat-icon"><i data-lucide="folder-open"></i></div>
+              <div class="stat-number" data-count="3">0</div>
+              <div class="stat-label">Projects Built</div>
+            </div>
+            <div class="stat-card" id="stat-certs">
+              <div class="stat-icon"><i data-lucide="award"></i></div>
+              <div class="stat-number" data-count="2">0</div>
+              <div class="stat-label">Certifications</div>
+            </div>
+            <div class="stat-card" id="stat-skills">
+              <div class="stat-icon"><i data-lucide="code-2"></i></div>
+              <div class="stat-number" data-count="6">0</div>
+              <div class="stat-label">Tech Skills</div>
+            </div>
+            <div class="stat-card" id="stat-year">
+              <div class="stat-icon"><i data-lucide="graduation-cap"></i></div>
+              <div class="stat-number" data-count="2027">0</div>
+              <div class="stat-label">Expected Graduation</div>
+            </div>
+          </div>
+
+          <div class="about-info-card">
+            <div class="info-row">
+              <i data-lucide="map-pin"></i>
+              <span>Thiruvarur, Tamil Nadu, India</span>
+            </div>
+            <div class="info-row">
+              <i data-lucide="mail"></i>
+              <a href="mailto:rithick1509@gmail.com">rithick1509@gmail.com</a>
+            </div>
+            <div class="info-row">
+              <i data-lucide="phone"></i>
+              <a href="tel:+916381587660">+91 6381587660</a>
+            </div>
+            <div class="info-row">
+              <i data-lucide="briefcase"></i>
+              <span class="availability">Open to Internships &amp; Projects</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SKILLS SECTION ===== -->
+  <section id="skills" class="section skills-section" aria-label="Skills section">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <span class="section-tag">What I Know</span>
+        <h2 class="section-title">Technical <span class="accent-gradient">Skills</span></h2>
+        <p class="section-subtitle">A curated stack of languages, tools, and technologies I work with</p>
+      </div>
+
+      <div class="skills-categories reveal-up">
+        <div class="skill-category">
+          <div class="skill-cat-header">
+            <div class="skill-cat-icon"><i data-lucide="brain"></i></div>
+            <h3>AI / Machine Learning</h3>
+          </div>
+          <div class="skill-cards">
+            <div class="skill-card">
+              <div class="skill-card-top">
+                <span class="skill-name">Python</span>
+                <span class="skill-pct">85%</span>
+              </div>
+              <div class="skill-bar"><div class="skill-fill" data-width="85"></div></div>
+            </div>
+            <div class="skill-card">
+              <div class="skill-card-top">
+                <span class="skill-name">Machine Learning</span>
+                <span class="skill-pct">70%</span>
+              </div>
+              <div class="skill-bar"><div class="skill-fill" data-width="70"></div></div>
+            </div>
+            <div class="skill-card">
+              <div class="skill-card-top">
+                <span class="skill-name">Data Analysis</span>
+                <span class="skill-pct">75%</span>
+              </div>
+              <div class="skill-bar"><div class="skill-fill" data-width="75"></div></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="skill-category">
+          <div class="skill-cat-header">
+            <div class="skill-cat-icon"><i data-lucide="globe"></i></div>
+            <h3>Web Technologies</h3>
+          </div>
+          <div class="skill-cards">
+            <div class="skill-card">
+              <div class="skill-card-top">
+                <span class="skill-name">HTML</span>
+                <span class="skill-pct">80%</span>
+              </div>
+              <div class="skill-bar"><div class="skill-fill" data-width="80"></div></div>
+            </div>
+            <div class="skill-card">
+              <div class="skill-card-top">
+                <span class="skill-name">CSS</span>
+                <span class="skill-pct">75%</span>
+              </div>
+              <div class="skill-bar"><div class="skill-fill" data-width="75"></div></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="skill-category">
+          <div class="skill-cat-header">
+            <div class="skill-cat-icon"><i data-lucide="database"></i></div>
+            <h3>Data & Databases</h3>
+          </div>
+          <div class="skill-cards">
+            <div class="skill-card">
+              <div class="skill-card-top">
+                <span class="skill-name">SQL</span>
+                <span class="skill-pct">72%</span>
+              </div>
+              <div class="skill-bar"><div class="skill-fill" data-width="72"></div></div>
+            </div>
+            <div class="skill-card">
+              <div class="skill-card-top">
+                <span class="skill-name">Excel / Data Viz</span>
+                <span class="skill-pct">78%</span>
+              </div>
+              <div class="skill-bar"><div class="skill-fill" data-width="78"></div></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="skill-category">
+          <div class="skill-cat-header">
+            <div class="skill-cat-icon"><i data-lucide="code"></i></div>
+            <h3>Programming</h3>
+          </div>
+          <div class="skill-cards">
+            <div class="skill-card">
+              <div class="skill-card-top">
+                <span class="skill-name">Java</span>
+                <span class="skill-pct">65%</span>
+              </div>
+              <div class="skill-bar"><div class="skill-fill" data-width="65"></div></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="skill-category">
+          <div class="skill-cat-header">
+            <div class="skill-cat-icon"><i data-lucide="video"></i></div>
+            <h3>Creative Tools</h3>
+          </div>
+          <div class="skill-cards">
+            <div class="skill-card">
+              <div class="skill-card-top">
+                <span class="skill-name">DaVinci Resolve</span>
+                <span class="skill-pct">80%</span>
+              </div>
+              <div class="skill-bar"><div class="skill-fill" data-width="80"></div></div>
+            </div>
+            <div class="skill-card">
+              <div class="skill-card-top">
+                <span class="skill-name">CapCut</span>
+                <span class="skill-pct">85%</span>
+              </div>
+              <div class="skill-bar"><div class="skill-fill" data-width="85"></div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Tech Pills -->
+      <div class="tech-pills reveal-up">
+        <div class="pill"><span>🐍</span> Python</div>
+        <div class="pill"><span>🌐</span> HTML/CSS</div>
+        <div class="pill"><span>☁️</span> AWS</div>
+        <div class="pill"><span>🍃</span> MongoDB</div>
+        <div class="pill"><span>🗄️</span> SQL</div>
+        <div class="pill"><span>☕</span> Java</div>
+        <div class="pill"><span>📊</span> Excel</div>
+        <div class="pill"><span>🎬</span> DaVinci</div>
+        <div class="pill"><span>✂️</span> CapCut</div>
+        <div class="pill"><span>🤖</span> ML</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PROJECTS SECTION ===== -->
+  <section id="projects" class="section projects-section" aria-label="Projects section">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <span class="section-tag">What I've Built</span>
+        <h2 class="section-title">Featured <span class="accent-gradient">Projects</span></h2>
+        <p class="section-subtitle">Intelligent applications powered by AI, data, and purposeful design</p>
+      </div>
+
+      <!-- Filter Buttons -->
+      <div class="project-filters reveal-up" role="group" aria-label="Project category filter">
+        <button class="filter-btn active" data-filter="all" id="filter-all">All</button>
+        <button class="filter-btn" data-filter="ai" id="filter-ai">AI / ML</button>
+        <button class="filter-btn" data-filter="data" id="filter-data">Data</button>
+        <button class="filter-btn" data-filter="web" id="filter-web">Web</button>
+      </div>
+
+      <div class="projects-grid" id="projects-grid">
+        <!-- Project 1: MindSense AI -->
+        <article class="project-card reveal-up" data-category="ai" id="project-mindsense">
+          <div class="project-card-inner">
+            <div class="project-header">
+              <div class="project-icon-wrap ai-icon">
+                <i data-lucide="brain-circuit"></i>
+              </div>
+              <div class="project-links-top">
+                <a href="#" class="icon-link" aria-label="GitHub Repository" title="View on GitHub">
+                  <i data-lucide="github"></i>
+                </a>
+                <a href="#" class="icon-link" aria-label="Live Demo" title="Live Demo">
+                  <i data-lucide="external-link"></i>
+                </a>
+              </div>
+            </div>
+
+            <div class="project-badges">
+              <span class="badge badge-featured">⭐ Featured</span>
+              <span class="badge badge-ai">AI / ML</span>
+            </div>
+
+            <h3 class="project-title">MindSense AI</h3>
+            <p class="project-subtitle">Mental Health Intelligence Platform</p>
+
+            <p class="project-desc">
+              An intelligent AI-powered platform that monitors and analyzes mental health parameters — mood fluctuations, stress levels, and anxiety patterns — delivering hyper-personalized insights and predictive emotional trend analysis using advanced machine learning techniques.
+            </p>
+
+            <div class="project-features">
+              <div class="feature-item"><i data-lucide="check-circle-2"></i> Real-time mood & stress monitoring</div>
+              <div class="feature-item"><i data-lucide="check-circle-2"></i> ML-powered emotional trend prediction</div>
+              <div class="feature-item"><i data-lucide="check-circle-2"></i> Personalized mental wellness insights</div>
+              <div class="feature-item"><i data-lucide="check-circle-2"></i> Interactive data visualizations</div>
+            </div>
+
+            <div class="project-tech">
+              <span class="tech-tag">Python</span>
+              <span class="tech-tag">Machine Learning</span>
+              <span class="tech-tag">Data Analysis</span>
+              <span class="tech-tag">scikit-learn</span>
+              <span class="tech-tag">Pandas</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 2: DataPulse Dashboard -->
+        <article class="project-card reveal-up" data-category="data" id="project-datapulse">
+          <div class="project-card-inner">
+            <div class="project-header">
+              <div class="project-icon-wrap data-icon">
+                <i data-lucide="bar-chart-3"></i>
+              </div>
+              <div class="project-links-top">
+                <a href="#" class="icon-link" aria-label="GitHub Repository" title="View on GitHub">
+                  <i data-lucide="github"></i>
+                </a>
+                <a href="#" class="icon-link" aria-label="Live Demo" title="Live Demo">
+                  <i data-lucide="external-link"></i>
+                </a>
+              </div>
+            </div>
+
+            <div class="project-badges">
+              <span class="badge badge-data">Data</span>
+            </div>
+
+            <h3 class="project-title">DataPulse Dashboard</h3>
+            <p class="project-subtitle">Interactive Analytics & Reporting Tool</p>
+
+            <p class="project-desc">
+              A comprehensive data analytics dashboard built to visualize complex datasets, generate actionable insights, and produce professional reports. Features dynamic chart rendering with real-time SQL query support and Excel-based data pipelines.
+            </p>
+
+            <div class="project-features">
+              <div class="feature-item"><i data-lucide="check-circle-2"></i> Dynamic chart generation & filtering</div>
+              <div class="feature-item"><i data-lucide="check-circle-2"></i> SQL query integration & data pipelines</div>
+              <div class="feature-item"><i data-lucide="check-circle-2"></i> Excel import/export automation</div>
+              <div class="feature-item"><i data-lucide="check-circle-2"></i> Exportable PDF reports</div>
+            </div>
+
+            <div class="project-tech">
+              <span class="tech-tag">Python</span>
+              <span class="tech-tag">SQL</span>
+              <span class="tech-tag">Excel</span>
+              <span class="tech-tag">Pandas</span>
+              <span class="tech-tag">Matplotlib</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 3: AWS Cloud Web App -->
+        <article class="project-card reveal-up" data-category="web" id="project-cloudapp">
+          <div class="project-card-inner">
+            <div class="project-header">
+              <div class="project-icon-wrap web-icon">
+                <i data-lucide="cloud"></i>
+              </div>
+              <div class="project-links-top">
+                <a href="#" class="icon-link" aria-label="GitHub Repository" title="View on GitHub">
+                  <i data-lucide="github"></i>
+                </a>
+                <a href="#" class="icon-link" aria-label="Live Demo" title="Live Demo">
+                  <i data-lucide="external-link"></i>
+                </a>
+              </div>
+            </div>
+
+            <div class="project-badges">
+              <span class="badge badge-web">Web</span>
+            </div>
+
+            <h3 class="project-title">CloudScale Web App</h3>
+            <p class="project-subtitle">AWS + MongoDB Powered Application</p>
+
+            <p class="project-desc">
+              A scalable web application leveraging AWS cloud infrastructure and MongoDB for high-performance data storage. Developed hands-on during the AWS-MongoDB Workshop at Sairam College, implementing cloud-native architectural patterns.
+            </p>
+
+            <div class="project-features">
+              <div class="feature-item"><i data-lucide="check-circle-2"></i> AWS cloud deployment & scaling</div>
+              <div class="feature-item"><i data-lucide="check-circle-2"></i> MongoDB NoSQL data modeling</div>
+              <div class="feature-item"><i data-lucide="check-circle-2"></i> RESTful API integration</div>
+              <div class="feature-item"><i data-lucide="check-circle-2"></i> HTML/CSS responsive front-end</div>
+            </div>
+
+            <div class="project-tech">
+              <span class="tech-tag">AWS</span>
+              <span class="tech-tag">MongoDB</span>
+              <span class="tech-tag">HTML</span>
+              <span class="tech-tag">CSS</span>
+              <span class="tech-tag">Python</span>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== EDUCATION SECTION ===== -->
+  <section id="education" class="section education-section" aria-label="Education section">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <span class="section-tag">Academic Journey</span>
+        <h2 class="section-title">Education &amp; <span class="accent-gradient">Learning</span></h2>
+        <p class="section-subtitle">Building a strong foundation in AI and Data Science</p>
+      </div>
+
+      <div class="timeline">
+        <div class="timeline-item reveal-up" id="edu-btech">
+          <div class="timeline-dot" aria-hidden="true">
+            <div class="dot-inner"></div>
+          </div>
+          <div class="timeline-card">
+            <div class="timeline-header">
+              <div class="edu-icon"><i data-lucide="graduation-cap"></i></div>
+              <div class="timeline-meta">
+                <span class="timeline-date">2023 – 2027</span>
+                <span class="timeline-status current">Currently Enrolled</span>
+              </div>
+            </div>
+            <h3 class="timeline-title">B.Tech in Artificial Intelligence &amp; Data Science</h3>
+            <p class="timeline-org">Dhanalakshmi Srinivasan Engineering College (Autonomous)</p>
+            <p class="timeline-location"><i data-lucide="map-pin"></i> Perambalur – 62121, Tamil Nadu</p>
+            <div class="timeline-highlights">
+              <div class="highlight-chip"><i data-lucide="cpu"></i> AI &amp; Machine Learning</div>
+              <div class="highlight-chip"><i data-lucide="database"></i> Data Science &amp; Analytics</div>
+              <div class="highlight-chip"><i data-lucide="code-2"></i> Python &amp; Java Programming</div>
+              <div class="highlight-chip"><i data-lucide="layers"></i> Cloud &amp; Database Systems</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CERTIFICATIONS SECTION ===== -->
+  <section id="certifications" class="section certifications-section" aria-label="Certifications section">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <span class="section-tag">Verified Learning</span>
+        <h2 class="section-title">Certifications &amp; <span class="accent-gradient">Achievements</span></h2>
+        <p class="section-subtitle">Continuous learning through industry workshops and competitions</p>
+      </div>
+
+      <div class="certs-grid">
+        <div class="cert-card reveal-up" id="cert-aws">
+          <div class="cert-card-inner">
+            <div class="cert-icon-wrap aws">
+              <i data-lucide="cloud"></i>
+            </div>
+            <div class="cert-badge-wrap">
+              <span class="cert-year-badge">2026</span>
+            </div>
+            <h3 class="cert-title">AWS – MongoDB Cloud Workshop</h3>
+            <p class="cert-org">Sairam College, Chennai</p>
+            <p class="cert-desc">
+              Hands-on participation in a cloud computing and NoSQL database workshop covering AWS infrastructure, MongoDB Atlas, and modern cloud-native application patterns.
+            </p>
+            <div class="cert-tags">
+              <span class="cert-tag">AWS</span>
+              <span class="cert-tag">MongoDB</span>
+              <span class="cert-tag">Cloud</span>
+            </div>
+            <div class="cert-footer">
+              <span class="cert-type workshop">Workshop</span>
+              <a href="#" class="cert-verify" aria-label="Verify certificate">
+                <i data-lucide="external-link"></i> Verify
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="cert-card reveal-up" id="cert-learnthon">
+          <div class="cert-card-inner">
+            <div class="cert-icon-wrap hackathon">
+              <i data-lucide="zap"></i>
+            </div>
+            <div class="cert-badge-wrap">
+              <span class="cert-year-badge">2025</span>
+            </div>
+            <h3 class="cert-title">LearnThon 2025</h3>
+            <p class="cert-org">National Learning Competition</p>
+            <p class="cert-desc">
+              Successfully participated in LearnThon 2025, a competitive learning event focused on rapid skill acquisition, problem-solving, and technical excellence under real-world constraints.
+            </p>
+            <div class="cert-tags">
+              <span class="cert-tag">Problem Solving</span>
+              <span class="cert-tag">Competition</span>
+              <span class="cert-tag">Technical</span>
+            </div>
+            <div class="cert-footer">
+              <span class="cert-type competition">Competition</span>
+              <a href="#" class="cert-verify" aria-label="Verify certificate">
+                <i data-lucide="external-link"></i> Verify
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Achievement Card -->
+        <div class="cert-card achievement-card reveal-up" id="cert-creative">
+          <div class="cert-card-inner">
+            <div class="cert-icon-wrap creative">
+              <i data-lucide="video"></i>
+            </div>
+            <div class="cert-badge-wrap">
+              <span class="cert-year-badge ongoing">Ongoing</span>
+            </div>
+            <h3 class="cert-title">Creative Media Production</h3>
+            <p class="cert-org">Self-Directed Expertise</p>
+            <p class="cert-desc">
+              Advanced proficiency in professional video editing using DaVinci Resolve and CapCut — producing high-quality, engaging content by combining analytical thinking with creative storytelling.
+            </p>
+            <div class="cert-tags">
+              <span class="cert-tag">DaVinci Resolve</span>
+              <span class="cert-tag">CapCut</span>
+              <span class="cert-tag">Video Editing</span>
+            </div>
+            <div class="cert-footer">
+              <span class="cert-type skill">Skill</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT SECTION ===== -->
+  <section id="contact" class="section contact-section" aria-label="Contact section">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <span class="section-tag">Let's Connect</span>
+        <h2 class="section-title">Get In <span class="accent-gradient">Touch</span></h2>
+        <p class="section-subtitle">Open to internships, collaborations, and exciting AI projects</p>
+      </div>
+
+      <div class="contact-grid">
+        <div class="contact-info reveal-left">
+          <div class="contact-intro">
+            <h3>Let's Build Something <span class="accent-gradient">Intelligent</span> Together</h3>
+            <p>
+              Whether you're looking for an AI enthusiast to join your team, a collaborator for a data-driven project, or simply want to chat about technology — my inbox is always open. I'm actively seeking internship opportunities and freelance projects in the AI/ML domain.
+            </p>
+          </div>
+
+          <div class="contact-details">
+            <a href="mailto:rithick1509@gmail.com" class="contact-item" id="contact-email">
+              <div class="contact-icon email-icon"><i data-lucide="mail"></i></div>
+              <div>
+                <span class="contact-label">Email</span>
+                <span class="contact-value">rithick1509@gmail.com</span>
+              </div>
+            </a>
+            <a href="tel:+916381587660" class="contact-item" id="contact-phone">
+              <div class="contact-icon phone-icon"><i data-lucide="phone"></i></div>
+              <div>
+                <span class="contact-label">Phone</span>
+                <span class="contact-value">+91 6381587660</span>
+              </div>
+            </a>
+            <div class="contact-item" id="contact-location">
+              <div class="contact-icon location-icon"><i data-lucide="map-pin"></i></div>
+              <div>
+                <span class="contact-label">Location</span>
+                <span class="contact-value">Thiruvarur, Tamil Nadu, India</span>
+              </div>
+            </div>
+            <div class="contact-item" id="contact-status">
+              <div class="contact-icon status-icon"><i data-lucide="circle-dot"></i></div>
+              <div>
+                <span class="contact-label">Status</span>
+                <span class="contact-value available">
+                  <span class="pulse-dot" aria-hidden="true"></span>
+                  Available for Opportunities
+                </span>
+              </div>
+            </div>
+          </div>
+
+          <div class="contact-socials">
+            <a href="mailto:rithick1509@gmail.com" class="social-btn" aria-label="Email">
+              <i data-lucide="mail"></i>
+            </a>
+            <a href="https://github.com/" class="social-btn" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+              <i data-lucide="github"></i>
+            </a>
+            <a href="https://linkedin.com/" class="social-btn" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+              <i data-lucide="linkedin"></i>
+            </a>
+            <a href="tel:+916381587660" class="social-btn" aria-label="Phone">
+              <i data-lucide="phone"></i>
+            </a>
+          </div>
+        </div>
+
+        <div class="contact-form-wrap reveal-right">
+          <form id="contact-form" class="contact-form" novalidate aria-label="Contact form">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="form-name" class="form-label">Full Name *</label>
+                <input
+                  type="text"
+                  id="form-name"
+                  name="name"
+                  class="form-input"
+                  placeholder="Your full name"
+                  required
+                  autocomplete="name"
+                  aria-required="true"
+                />
+              </div>
+              <div class="form-group">
+                <label for="form-email" class="form-label">Email Address *</label>
+                <input
+                  type="email"
+                  id="form-email"
+                  name="email"
+                  class="form-input"
+                  placeholder="your@email.com"
+                  required
+                  autocomplete="email"
+                  aria-required="true"
+                />
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="form-subject" class="form-label">Subject *</label>
+              <select id="form-subject" name="subject" class="form-input form-select" required aria-required="true">
+                <option value="" disabled selected>Select a topic...</option>
+                <option value="internship">Internship Opportunity</option>
+                <option value="collaboration">Project Collaboration</option>
+                <option value="freelance">Freelance Work</option>
+                <option value="general">General Inquiry</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="form-message" class="form-label">Message *</label>
+              <textarea
+                id="form-message"
+                name="message"
+                class="form-input form-textarea"
+                placeholder="Tell me about your project, opportunity, or idea..."
+                rows="5"
+                required
+                aria-required="true"
+              ></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-submit" id="form-submit">
+              <i data-lucide="send"></i>
+              <span>Send Message</span>
+            </button>
+
+            <div id="form-status" class="form-status" role="alert" aria-live="polite"></div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer" role="contentinfo">
+    <div class="footer-container">
+      <div class="footer-brand">
+        <span class="logo-text">RS</span>
+        <span class="logo-dot"></span>
+        <p>Building intelligent systems, one line at a time.</p>
+      </div>
+
+      <div class="footer-links">
+        <a href="#home" class="footer-link">Home</a>
+        <a href="#about" class="footer-link">About</a>
+        <a href="#projects" class="footer-link">Projects</a>
+        <a href="#contact" class="footer-link">Contact</a>
+      </div>
+
+      <div class="footer-copy">
+        <p>&copy; 2026 Rithikkumar S. Crafted with ❤️ and AI.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to Top -->
+  <button id="back-to-top" class="back-to-top" aria-label="Back to top">
+    <i data-lucide="arrow-up"></i>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
